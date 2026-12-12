@@ -1,0 +1,194 @@
+#root {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 22px;
+    margin: 25px 0 15px;
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+    color: #1e293b;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #93c5fd;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-bottom: 24px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.cabecalho h1 {
+    color: #2563eb;
+    font-size: 32px;
+    margin-bottom: 4px;
+}
+
+.cabecalho p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.cabecalho nav {
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.cabecalho nav button {
+    background-color: transparent;
+    color: #64748b;
+}
+
+.cabecalho nav button:hover {
+    background-color: #e2e8f0;
+}
+
+.cabecalho nav button.ativo {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Cartões dos eventos */
+
+.card-evento {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 15px;
+}
+
+.card-evento h3 {
+    font-size: 20px;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+.card-evento p {
+    color: #64748b;
+    margin-bottom: 5px;
+}
+
+.card-evento button {
+    margin-top: 15px;
+    margin-right: 10px;
+}
+
+.card-evento button:last-child {
+    background-color: #dc2626;
+}
+
+.card-evento button:last-child:hover {
+    background-color: #b91c1c;
+}
+
+/* Cartões das categorias */
+
+.card-categoria {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 15px;
+}
+
+.card-categoria strong {
+    font-size: 20px;
+    color: #1e293b;
+}
+
+.card-categoria p {
+    color: #64748b;
+    margin-top: 8px;
+}
+
+.card-categoria button {
+    margin-top: 15px;
+    margin-right: 10px;
+}
+
+.card-categoria button:last-child {
+    background-color: #dc2626;
+}
+
+.card-categoria button:last-child:hover {
+    background-color: #b91c1c;
+}
+
+.lista-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card-evento,
+.card-categoria {
+    margin-bottom: 0;
+}
+
+.lista-vazia {
+    background-color: white;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    color: #64748b;
+}
